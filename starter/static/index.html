@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="A simple, fast place to capture and keep your notes.">
+  <title>Quick Notes — Your thoughts, organised</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Quick Notes home"><span class="brand-icon">Q</span><span>quick<span class="brand-light">notes</span></span></a>
+      <span class="local-badge"><span class="status-dot"></span> Saved locally</span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR PERSONAL SPACE</p>
+      <h1 id="page-title">A clear mind starts<br>with a <span>quick note.</span></h1>
+      <p class="intro-copy">Capture ideas, reminders and little things worth remembering.</p>
+    </section>
+
+    <section class="composer panel" aria-labelledby="compose-title">
+      <div class="section-heading">
+        <div><span class="step-label">01 / CAPTURE</span><h2 id="compose-title">Write something down</h2></div>
+        <span class="pencil-icon" aria-hidden="true">✎</span>
+      </div>
+      <form id="note-form" novalidate>
+        <label class="visually-hidden" for="note-text">Your note</label>
+        <textarea id="note-text" rows="4" maxlength="1000" placeholder="What's on your mind? Start typing…"></textarea>
+        <div class="form-footer">
+          <span id="character-count" class="counter">0/1000</span>
+          <button type="submit" id="save"><span>Save note</span><span aria-hidden="true">↗</span></button>
+        </div>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="saved-section" aria-labelledby="saved-title">
+      <div class="saved-heading">
+        <div><span class="step-label">02 / YOUR COLLECTION</span><h2 id="saved-title">Saved notes</h2></div>
+        <span class="private-label">Private to this device</span>
+      </div>
+      <p id="empty" class="empty-state"><span class="empty-icon" aria-hidden="true">✧</span><strong>Your space is ready.</strong><span>Your saved notes will appear here, newest first.</span></p>
+      <ul id="notes" class="notes-list" aria-live="polite"></ul>
+    </section>
+    <footer class="footer"><span>QUICK NOTES</span><span>Small thoughts. Kept safe.</span></footer>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

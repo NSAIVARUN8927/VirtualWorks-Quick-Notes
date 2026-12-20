@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+starter/notes.db
+.notes_check_marker
+.DS_Store
